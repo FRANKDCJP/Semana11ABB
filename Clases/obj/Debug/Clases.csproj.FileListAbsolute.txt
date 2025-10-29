@@ -1,0 +1,6 @@
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Clases\bin\Debug\Clases.dll
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Clases\bin\Debug\Clases.pdb
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Clases\obj\Debug\Clases.dll
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Clases\obj\Debug\Clases.pdb

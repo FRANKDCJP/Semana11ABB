@@ -1,0 +1,11 @@
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\bin\Debug\Ejercucion.exe.config
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\bin\Debug\Ejercucion.exe
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\bin\Debug\Ejercucion.pdb
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\bin\Debug\Clases.dll
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\bin\Debug\Clases.pdb
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\obj\Debug\Ejercucion.csproj.AssemblyReference.cache
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\obj\Debug\Ejercucion.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\obj\Debug\Ejercucion.csproj.Up2Date
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\obj\Debug\Ejercucion.exe
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\obj\Debug\Ejercucion.pdb
+C:\Users\UCLAB700\source\repos\Semana11_EstDat_3387\Ejercucion\obj\Debug\Ejercucion.exe.config
